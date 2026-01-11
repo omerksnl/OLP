@@ -1,0 +1,10 @@
+{
+  "name": "olp-system",
+  "version": "1.0.0",
+  "description": "Online Learning Planner System",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && mvn spring-boot:run",
+    "frontend": "cd frontend && python -m http.server 3000"
+  }
+}
